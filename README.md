@@ -1,5 +1,3 @@
-#  my-first-project_<261401003> 
-My first GitHub repository
 # My First Project
  ## About 
  This is my first GitHub repository created in ICT Lab.
